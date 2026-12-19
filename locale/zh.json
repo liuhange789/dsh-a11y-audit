@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "无障碍体检",
+    "description": "静态扫描 HTML / JSX / TSX / Vue / Svelte 的无障碍问题：img 缺 alt、button 无可访问名称、input 无 label、html 缺 lang、标题跳级、tabindex>0、a 空 href、iframe 无 title、autoplay 无 controls、对比度不足；给出 WCAG 条款号、file:line 与修复片段，支持 .bak 备份的自动修复。零配置、零密钥。"
+  }
+}

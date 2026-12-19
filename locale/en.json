@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "A11y Audit",
+    "description": "Static accessibility audit for HTML / JSX / TSX / Vue / Svelte: missing alt, unlabeled inputs, heading skips, positive tabindex, contrast and more — with WCAG criteria, file:line, fix snippets and safe auto-fixes. No config, no API key."
+  }
+}

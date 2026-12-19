@@ -1,0 +1,19 @@
+{
+  "name": "dsh-a11y-audit",
+  "displayName": { "en": "A11y Audit", "zh": "无障碍体检" },
+  "tagline": {
+    "en": "Find accessibility issues in HTML/JSX with WCAG references and safe auto-fixes.",
+    "zh": "给 HTML/JSX 做无障碍体检：WCAG 条款号、file:line 与安全自动修复"
+  },
+  "description": {
+    "en": "Static audit of HTML / JSX / TSX / Vue / Svelte: img missing alt, button without accessible name, input without label, html missing lang, heading level skips, tabindex>0, empty <a> href, iframe without title, autoplay video without controls, inline-style contrast. Every finding carries its WCAG criterion, file:line and a fix snippet. Score = 100 − Critical×12 − Serious×6 − Moderate×2; a11y_fix writes a .bak backup first. No config, no API key.",
+    "zh": "扫描 HTML / JSX / TSX / Vue / Svelte：img 缺 alt、button 无名称、input 无 label、html 缺 lang、标题跳级、tabindex>0、a 空 href、iframe 无 title、autoplay 无 controls、对比度不足；每条带 WCAG 条款号、file:line 和修复片段。分数 = 100 − Critical×12 − Serious×6 − Moderate×2；a11y_fix 写前 .bak 备份。"
+  },
+  "tags": ["dsh", "accessibility", "a11y", "wcag", "audit", "html", "jsx"],
+  "tools": ["a11y_audit", "a11y_fix", "a11y_report"],
+  "commands": ["a11y"],
+  "install": "dsh plugin --profile web add dsh-a11y-audit",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

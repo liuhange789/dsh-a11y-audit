@@ -1,0 +1,24 @@
+{
+  "name": "dsh-a11y-audit",
+  "version": "0.1.0",
+  "description": "Static accessibility audit for HTML / JSX / TSX / Vue / Svelte: missing alt, unlabeled inputs, heading skips, positive tabindex, contrast and more — with WCAG criteria, file:line, fix snippets and safe auto-fixes. No config, no API key.",
+  "keywords": ["dsh", "dsh-plugin", "accessibility", "a11y", "wcag", "audit", "html", "jsx"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": { ".": "./lib/index.js", "./package.json": "./package.json" },
+  "files": ["lib", "cordis.patch.yml", "locale", "README.md", "README.zh.md", "LICENSE", "listing.json"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20" },
+  "repository": { "type": "git", "url": "git+https://github.com/liuhange789/dsh-a11y-audit.git" },
+  "homepage": "https://github.com/liuhange789/dsh-a11y-audit#readme",
+  "bugs": { "url": "https://github.com/liuhange789/dsh-a11y-audit/issues" },
+  "publishConfig": { "access": "public", "provenance": true }
+}
