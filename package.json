@@ -1,8 +1,8 @@
 {
   "name": "dsh-a11y-audit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Static accessibility audit for HTML / JSX / TSX / Vue / Svelte: missing alt, unlabeled inputs, heading skips, positive tabindex, contrast and more — with WCAG criteria, file:line, fix snippets and safe auto-fixes. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "accessibility", "a11y", "wcag", "audit", "html", "jsx"],
+  "keywords": ["dsh", "dsh-plugin", "accessibility", "a11y", "wcag", "audit", "html", "jsx","无障碍","可访问性","WCAG"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
